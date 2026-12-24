@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dl_DZoUm.js";import{In as t,mr as n,t as r}from"./jsx-runtime-CDzLZ-LV.js";import{t as i}from"./db-CcVedx8l.js";var a=e(n(),1),o=r();function s({children:e}){let[n,r]=a.useState(``);return a.useEffect(()=>{t(i).then(r,()=>{})},[]),n&&e(o.jsx(`a`,{href:`mailto:${n}`,children:n}))}export{s as t};
