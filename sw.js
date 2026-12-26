@@ -2,6 +2,7 @@
 // Se instala al descargar la primera (src/offline-map.ts).
 const SHELL = 'web';
 const MAP_HOST = 'tiles.openfreemap.org';
+const ICONS = ['', '@2x'].flatMap((size) => [`/mapa/iconos${size}.json`, `/mapa/iconos${size}.png`]);
 // Con mala cobertura la red puede tardar minutos en decir que no.
 const PATIENCE_MS = 4000;
 
@@ -18,7 +19,7 @@ self.addEventListener('fetch', (event) => {
   if (url.host === MAP_HOST) return event.respondWith(mapFile(request, url));
   if (url.origin !== self.location.origin) return;
   if (request.mode === 'navigate') event.respondWith(page(event));
-  else if (url.pathname.startsWith('/assets/') || url.pathname === '/icon.svg')
+  else if (/^\/(assets|mapa)\//.test(url.pathname) || url.pathname === '/icon.svg')
     event.respondWith(savedFirst(request, request));
 });
 
@@ -31,7 +32,7 @@ async function saveShell() {
     );
     const cache = await caches.open(SHELL);
     const kept = await cache.keys();
-    await cache.addAll(['/', '/icon.svg', ...[...files].map((file) => `/${file}`)]);
+    await cache.addAll(['/', '/icon.svg', ...ICONS, ...[...files].map((file) => `/${file}`)]);
     for (const request of kept) {
       const { pathname } = new URL(request.url);
       if (pathname.startsWith('/assets/') && !files.has(pathname.slice(1))) await cache.delete(request);
