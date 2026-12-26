@@ -1,0 +1,1 @@
+import{n as e}from"./jsx-runtime-vuOeAAfE.js";var t=({name:t,kind:n})=>t||e.route.kinds[n],n=({name:t,brand:n,kind:r})=>t??n??e.route.poiKinds[r];export{t as n,n as t};
