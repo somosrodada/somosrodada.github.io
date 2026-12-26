@@ -1,0 +1,1 @@
+import{pi as e}from"./i18n-Dl8L-oyf.js";var t=e();function n(){return t.jsxs(`small`,{className:`map-credit muted`,children:[t.jsx(`a`,{href:`https://www.openmaptiles.org/`,children:`© OpenMapTiles`}),` ·`,` `,t.jsx(`a`,{href:`https://www.openstreetmap.org/copyright`,children:`© OpenStreetMap`})]})}export{n as t};
