@@ -1,0 +1,1 @@
+import{t as e,ti as t}from"./i18n-Kto-m104.js";var n=t();function r({onRetry:t}){return n.jsxs(`div`,{className:`stack`,children:[n.jsx(`p`,{role:`alert`,children:e.common.error}),n.jsx(`button`,{type:`button`,className:`fit`,onClick:t,children:e.common.retry})]})}export{r as t};
