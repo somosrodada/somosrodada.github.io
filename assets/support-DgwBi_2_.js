@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dl_DZoUm.js";import{Ci as t,Yr as n,wi as r}from"./i18n-jFhtsBsV.js";import{n as i}from"./db-K-cP2VYI.js";var a=e(r(),1),o=t();function s({children:e}){let[t,r]=a.useState(``);return a.useEffect(()=>{n(i).then(r,()=>{})},[]),t?e(o.jsx(`a`,{href:`mailto:${t}`,children:t})):null}export{s as t};
