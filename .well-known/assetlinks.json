@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.somosrodada",
+      "sha256_cert_fingerprints": [
+        "8E:E6:74:60:12:F8:18:6C:CC:99:BF:AB:CA:0C:0A:B9:C2:0B:CE:72:5F:4E:50:E1:58:74:14:59:BC:34:CA:BF"
+      ]
+    }
+  }
+]

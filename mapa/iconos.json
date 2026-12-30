@@ -1,0 +1,23 @@
+{
+  "airport_11": { "height": 17, "pixelRatio": 1, "width": 17, "x": 0, "y": 0 },
+  "circle_11_black": { "height": 17, "pixelRatio": 1, "width": 17, "x": 17, "y": 0 },
+  "oneway": { "height": 21, "pixelRatio": 1, "width": 21, "x": 34, "y": 0 },
+  "road_1": { "height": 14, "pixelRatio": 1, "width": 14, "x": 55, "y": 0 },
+  "road_2": { "height": 14, "pixelRatio": 1, "width": 20, "x": 69, "y": 0 },
+  "road_3": { "height": 14, "pixelRatio": 1, "width": 25, "x": 89, "y": 0 },
+  "road_4": { "height": 14, "pixelRatio": 1, "width": 31, "x": 114, "y": 0 },
+  "road_5": { "height": 14, "pixelRatio": 1, "width": 36, "x": 145, "y": 0 },
+  "road_6": { "height": 14, "pixelRatio": 1, "width": 40, "x": 181, "y": 0 },
+  "us-highway_1": { "height": 17, "pixelRatio": 1, "width": 17, "x": 221, "y": 0 },
+  "us-highway_2": { "height": 17, "pixelRatio": 1, "width": 17, "x": 238, "y": 0 },
+  "us-highway_3": { "height": 17, "pixelRatio": 1, "width": 21, "x": 255, "y": 0 },
+  "us-interstate_1": { "height": 17, "pixelRatio": 1, "width": 17, "x": 276, "y": 0 },
+  "us-interstate_2": { "height": 17, "pixelRatio": 1, "width": 17, "x": 293, "y": 0 },
+  "us-interstate_3": { "height": 17, "pixelRatio": 1, "width": 21, "x": 310, "y": 0 },
+  "us-state_1": { "height": 14, "pixelRatio": 1, "width": 17, "x": 331, "y": 0 },
+  "us-state_2": { "height": 14, "pixelRatio": 1, "width": 22, "x": 348, "y": 0 },
+  "us-state_3": { "height": 14, "pixelRatio": 1, "width": 27, "x": 370, "y": 0 },
+  "us-state_4": { "height": 14, "pixelRatio": 1, "width": 32, "x": 397, "y": 0 },
+  "us-state_5": { "height": 14, "pixelRatio": 1, "width": 37, "x": 429, "y": 0 },
+  "us-state_6": { "height": 14, "pixelRatio": 1, "width": 42, "x": 466, "y": 0 }
+}
